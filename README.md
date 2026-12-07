@@ -1,4 +1,4 @@
-# Pong TUI
+# Jogo-Pongo_ELEUDSON - Pong TUI
 
 Jogo Pong em modo texto (TUI), desenvolvido em C99 com `bibtela` e `ncursesw`.
 
